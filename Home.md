@@ -1,1 +1,10 @@
-Welcome to the test-environment-4 wiki!
+# Test environment-4 wiki
+
+## Markdown is cool
+Always use markdown  
+second row `my-file.json`
+```mermaid
+
+
+
+
